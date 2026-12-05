@@ -1,0 +1,17 @@
+{
+  "name": "Tima API Platform",
+  "short_name": "Tima API",
+  "description": "Portal manajemen Tima API Platform",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

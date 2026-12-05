@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{P as e,R as t,U as n,V as r}from"#entry";var i={class:`min-h-screen bg-slate-950 text-slate-100 font-sans`},a=t({__name:`auth`,setup(t){return(t,a)=>(r(),e(`div`,i,[n(t.$slots,`default`)]))}});export{a as default};
